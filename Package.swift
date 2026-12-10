@@ -16,7 +16,7 @@ let package = Package(
     dependencies: [
         .package(
             url: "https://github.com/tradplus/TradPlusAdSDK-SPM.git",
-            .exact("15.19.0")
+            .exact("15.20.0")
         ),
         .package(
             url: "https://github.com/Ogury/ogury-sdk-spm.git",
@@ -36,8 +36,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "TPOguryAdapter",
-            url: "https://github.com/tradplus/TradPlusAdSDK-SPM-Ogury/releases/download/15.19.0/TPOguryAdapter-15.19.0.xcframework.zip",
-            checksum: "08b32128c9a89d6c2daa39354b6adf9ffd307bf81114d7050cad098e4d4ef1fa"
+            url: "https://github.com/tradplus/TradPlusAdSDK-SPM-Ogury/releases/download/15.20.0/TPOguryAdapter-15.20.0.xcframework.zip",
+            checksum: "925559ea78cd9a8b5bb4dea8eea397515df16a74e2caf1502a94d0aa6b6a89e1"
         ),
     ]
 )

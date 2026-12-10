@@ -1,6 +1,6 @@
 # TradPlus Ogury Adapter Swift Package
 
-Swift Package Manager support for the TradPlus Ogury adapter (15.19.0).
+Swift Package Manager support for the TradPlus Ogury adapter (15.20.0).
 
 ## Installation
 
@@ -9,12 +9,12 @@ https://github.com/tradplus/TradPlusAdSDK-SPM-Ogury.git
 ```
 
 ```swift
-.package(url: "https://github.com/tradplus/TradPlusAdSDK-SPM-Ogury.git", exact: "15.19.0")
+.package(url: "https://github.com/tradplus/TradPlusAdSDK-SPM-Ogury.git", exact: "15.20.0")
 ```
 
 Third-party dependency: Ogury SDK `5.4.0`.
 
 ## Notes
 
-- This package automatically resolves `TradPlusAdSDK` 15.19.0.
+- This package automatically resolves `TradPlusAdSDK` 15.20.0.
 - Add `-ObjC` to the app target's `Other Linker Flags` if required.
